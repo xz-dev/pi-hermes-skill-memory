@@ -131,4 +131,4 @@ Current notebook acceptance and native terminal evidence are recorded in [notebo
 
 ## License
 
-[MIT](LICENSE). Adapted upstream code retains its notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Licensed under [AGPL-3.0-only](LICENSE). Code contributed before ade1e63 was released under the MIT License (see [LICENSE-MIT](LICENSE-MIT)); those notices are retained. Adapted upstream code retains its notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

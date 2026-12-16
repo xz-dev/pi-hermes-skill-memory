@@ -2,7 +2,7 @@
   "name": "pi-hermes-skill-memory",
   "version": "0.1.0",
   "private": true,
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "author": "Xiangzhe",
   "repository": {
     "type": "git",
@@ -11,7 +11,7 @@
   "bugs": { "url": "https://github.com/xz-dev/pi-hermes-skill-memory/issues" },
   "homepage": "https://github.com/xz-dev/pi-hermes-skill-memory#readme",
   "keywords": ["pi", "pi-package", "pi-extension", "skills"],
-  "files": ["src", "docs", "README.md", "LICENSE", "THIRD_PARTY_NOTICES.md"],
+  "files": ["src", "docs", "README.md", "LICENSE", "LICENSE-MIT", "THIRD_PARTY_NOTICES.md"],
   "type": "module",
   "description": "Search-first managed skills for official Pi",
   "engines": {
